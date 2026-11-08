@@ -52,7 +52,7 @@ For the plugin: `/plugin uninstall tinypowers@tinypowers-marketplace`, and optio
 
 ## Use
 
-Invoke with `/tinypowers`, or let it trigger on "build", "add feature", "implement", "fix".
+Invoke with `/tinypowers`, or let it trigger whenever you ask for a code change (a feature, a bug fix, the next step of a spec or plan), however you phrase it.
 
 ## How it works
 
